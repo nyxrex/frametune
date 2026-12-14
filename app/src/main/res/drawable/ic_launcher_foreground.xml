@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FrameTune: F inclinada (velocidad), dentro de la zona segura de 66×66. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFFFFF" android:pathData="M43.24,32.40L73.84,32.40L71.57,43.20L51.77,43.20L50.44,49.50L63.04,49.50L60.97,59.40L48.37,59.40L44.96,75.60L34.16,75.60Z" />
+</vector>
